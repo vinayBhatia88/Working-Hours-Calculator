@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<title>Working Hours Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">
+    <h1>🕒 Working Hours Tracker</h1>
+  </div>
+
+  <div class="nav-right">
+    <a href="https://www.linkedin.com/in/bhatia-vinay/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/vinayBhatia88" target="_blank">GitHub</a>
+    <a href="mailto:vbhatia368@gmail.com">Email</a>
+    <a href="https://vinaybhatia88.github.io/portfolio-website/" target="_blank" class="portfolio">Portfolio</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <textarea id="data" placeholder="Paste your logs here..."></textarea>
+
+  <div class="buttons">
+    <button onclick="calculate()">Calculate</button>
+    <button onclick="refreshPage()" class="refresh">Refresh</button>
+  </div>
+
+  <div class="cards">
+    <div class="card work">
+      <h3>Work Time</h3>
+      <p id="work">--</p>
+    </div>
+
+    <div class="card break">
+      <h3>Break Time</h3>
+      <p id="break">--</p>
+    </div>
+
+    <div class="card remain">
+      <h3>Remaining</h3>
+      <p id="remaining">--</p>
+    </div>
+
+    <div class="card logout">
+      <h3>Logout Time</h3>
+      <p id="logout">--</p>
+    </div>
+    <div class="card total">
+    <h3>9 Hr Logout</h3>
+    <p id="logout9">--</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<footer class="footer">
+  Built by VINAY BHATIA | Working Hours Tracker | © 2026 All Rights Reserved
+</footer>
+
+</body>
+</html>

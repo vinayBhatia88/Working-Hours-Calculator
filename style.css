@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+textarea {
+  width: 90%;
+  height: 150px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:first-child {
+  background: #00c6ff;
+  color: white;
+}
+
+.refresh {
+  background: #ff4b5c;
+  color: white;
+}
+.total {
+  background: #ff9966;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  gap: 15px;
+}
+
+.card {
+  width: 180px;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Different colors */
+.work {
+  background: #00b09b;
+}
+
+.break {
+  background: #ff7e5f;
+}
+
+.remain {
+  background: #f7971e;
+}
+
+.logout {
+  background: #8e2de2;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+.footer {
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #ddd;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(5px);
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: linear-gradient(90deg, #141e30, #243b55);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.nav-left {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* Hover */
+.nav-right a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Portfolio special button */
+.portfolio {
+  background: #00c6ff;
+  color: white !important;
+  font-weight: bold;
+}
+
+.portfolio:hover {
+  background: white;
+  color: #243b55 !important;
+}
